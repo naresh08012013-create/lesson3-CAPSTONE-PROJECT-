@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>website</title>
+        <link rel="stylesheet" href="style.css">
+        <span class="border trans"  style="font-size: 50px; ">
+        <center>Welcome to my website</center>
+        </span><br>
+    </head>
+    <body>
+        <section class="section section-dark">
+        <h2>section one</h2>
+        <p>imhyhyhtrfy gyhfyutu rtugthuhguyh uthfyttgr t5gy</p>
+        </section>
+        <div class="pimg3">
+            <div class="ptext">
+                <span class="border trans">image to text</span> 
+            </div>
+        </div> 
+        <section>
+            <img class="myslides" src="1.jpg" style="height: 500px;width:1340px">
+            <img class="myslides" src="2.jpg" style="height: 500px;width:1340px">
+             <img class="myslides" src="3.jpg" style="height: 500px;width:1340px">
+              <img class="myslides" src="4.jpg" style="height: 500px;width:1340px">
+               <img class="myslides" src="5.jpg" style="height: 500px;width:1340px">
+        </section> 
+        <script>
+        var myIndex = 0;
+        carousal();
+        function carousal() {
+            var i;
+            var x = document.getElementsByClassName("myslides");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            myIndex++;
+            if (myIndex > x.length) {
+                myIndex = 1;
+            }
+            x[myIndex - 1].style.display = "block";
+            setTimeout(carousal, 3000);
+        }
+        </script>
+    </body>
+</html>
